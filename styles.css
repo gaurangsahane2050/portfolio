@@ -265,6 +265,15 @@ a.cover:hover .cover__metric { transform: translateY(-6px); }
 .tags i { font-style: normal; color: #c8c8c3; margin-inline: 6px; }
 .card-work__desc { margin-top: 10px; max-width: 62ch; font-size: 15.5px; line-height: 1.6; color: var(--ink-2); }
 .stack { margin-top: 12px; font-size: 13px; color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.links a {
+  padding: 7px 14px; border: 1px solid #d9d9d5; border-radius: 999px;
+  font-size: 13px; font-weight: 500; line-height: 1.2;
+  transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+.links a:hover { border-color: var(--ink); }
+.links a:first-child:not(:only-child) { background: var(--ink); border-color: var(--ink); color: #fff; }
+.links a:first-child:not(:only-child):hover { background: #2b2b2b; }
 
 .more { margin-top: clamp(80px, 10vw, 120px); }
 .more__title { margin-bottom: 20px; font-size: clamp(24px, 2.6vw, 32px); letter-spacing: -0.035em; }
